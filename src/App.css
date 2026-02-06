@@ -1,0 +1,87 @@
+.container {
+  background-color: hsl(273, 78%, 84%);
+  margin: 15px 450px;
+  justify-items: center;
+  border: 2px hsl(273, 78%, 84%) ;
+  border-radius:15px;
+  min-height:600px;
+}
+
+@media (max-width:1500px) {
+  .container{
+      margin-left: 0;
+      margin-right: 0;
+  }
+}
+
+h2 {
+  text-align: center;
+  width: 100%;
+}
+
+.addtodo {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.h31,.h32 {
+  margin:0 10px;
+}
+
+input {
+  margin: 10px;
+  width: 88%;
+  font-size: medium;
+  border: 2px solid white;
+  border-radius: 10px;
+}
+
+button {
+  background-color: rgb(74, 8, 135);
+  color: white;
+  padding: 5px;
+  border-radius: 10px;
+  border: none;
+}
+
+button:hover {
+  background-color: rgb(48, 2, 92);
+}
+
+.todos {
+  width: 100%;
+  background-color: hsl(273, 78%, 84%);
+  border: 2px hsl(273, 78%, 84%) ;
+  border-radius:15px;
+  
+}
+
+.notodo {
+  padding:0px 10px;
+}
+
+.todo {
+  margin: 2px 10px;
+  display: flex;
+  width: 97%;
+  justify-content: space-between;
+}
+
+.todotext {
+  width:86%;
+  overflow-wrap: break-word;
+ /* background-color: hsl(270, 78%, 84%); */
+}
+
+.buttons {
+ display: flex;
+ gap:10px;
+ align-items: center;
+ 
+}
+
+.buttons>button{
+  height: 27px;;
+}
+
+
